@@ -1,0 +1,50 @@
+[
+  {
+    "Name":"Alice",
+    "Age":26,
+    "City":"New York",
+    "Salary":70000,
+    "Department":"IT",
+    "Annual_Bonus":7000.0
+  },
+  {
+    "Name":"Bob",
+    "Age":30,
+    "City":"Los Angeles",
+    "Salary":80000,
+    "Department":"Sales",
+    "Annual_Bonus":8000.0
+  },
+  {
+    "Name":"Charlie",
+    "Age":35,
+    "City":"Chicago",
+    "Salary":90000,
+    "Department":"IT",
+    "Annual_Bonus":9000.0
+  },
+  {
+    "Name":"Diana",
+    "Age":28,
+    "City":"Houston",
+    "Salary":75000,
+    "Department":"HR",
+    "Annual_Bonus":7500.0
+  },
+  {
+    "Name":"Eve",
+    "Age":32,
+    "City":"Phoenix",
+    "Salary":85000,
+    "Department":"Sales",
+    "Annual_Bonus":8500.0
+  },
+  {
+    "Name":"Frank",
+    "Age":29,
+    "City":"Boston",
+    "Salary":78000,
+    "Department":"IT",
+    "Annual_Bonus":7800.0
+  }
+]
